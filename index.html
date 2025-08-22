@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ganesh Reddy's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Ganesh Reddy Kovvuri</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills ">Skills</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact ">Contact</a></li>
+
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Ganesh Reddy Kovvuri</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toogleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toogleMenu()">Experience</a></li>
+          <li><a href="#skills " onclick="toggleMenu()">Skills</a></li>
+          <li><a href="#projects" onclick="toogleMenu()">Project</a></li>
+          <li><a href="#contact " onclick="toogleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img
+          style="border-radius: 50%"
+          src="assests/profile-pic.jpg"
+          alt="Ganesh Reddy profile picture"
+        />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello , I'm</p>
+        <h1 class="title">Ganesh Reddy Kovvuri</h1>
+        <p class="section__text__p2">Computer Science Engineer</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            onclick="window.open('./assests/Resume.pdf')"
+          >
+            Open CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="assests/linkedin.png"
+            alt="My LinkedIn Profile"
+            class="icon"
+            onclick="window.open('https://www.linkedin.com/in/kovvuri-srimanna-ganesh-bhaskar-reddy-7102572a2/', '_blank')"
+          />
+          <img
+            src="assests/github.png"
+            alt="My github Profile"
+            class="icon"
+            onclick="window.open('https://github.com/GaneshReddyKovvuri369')"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+
+      <div class="about-cards">
+        <div class="about-card">
+          <img
+            src="assests/experience.png"
+            alt="experience icon"
+            class="icon"
+          />
+          <h3>Experience</h3>
+          <p>Python Developer Intern<br />Insient, Hyderabad</p>
+        </div>
+        <div class="about-card">
+          <img src="assests/education.png" alt="education icon" class="icon" />
+          <h3>Education</h3>
+          <p>Bennett University<br />B.Tech – Computer Science</p>
+        </div>
+      </div>
+
+      <p class="about-text">
+        I am a Computer Science Engineer passionate about building impactful
+        software solutions. My journey includes an internship as a
+        <strong>Python Developer at Insient, Hyderabad</strong>, where I worked
+        on automation and backend scripting. <br /><br />
+        I’ve built projects like <strong>FIT KING</strong>,
+        <strong>Plant Disease Prediction</strong>, <strong>Cinemaverse</strong>,
+        and an <strong>AI-based Medical Recommendation System</strong>.
+        Alongside tech, I’m also passionate about sports, achieving 2 Gold and 1
+        Silver in <strong>Kabaddi</strong> at interschool competitions.
+      </p>
+    </section>
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+
+      <div class="experience-container">
+        <div class="experience-card">
+          <h2>Data Analyst Intern</h2>
+          <h3>Insient (Remote)</h3>
+          <p class="duration">Jan 2025 – May 2025</p>
+          <ul>
+            <li>
+              Developed automation scripts to process and analyze Excel data
+              efficiently.
+            </li>
+            <li>
+              Implemented JSON mapping techniques to structure and extract key
+              insights.
+            </li>
+            <li>
+              Streamlined data summarization for faster and more accurate
+              reporting.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="skills">
+  <p class="section__text__p1">Explore My</p>
+  <h1 class="title">Skills</h1>
+
+  <div class="skills-container">
+    <div class="skills-card">
+      <h3>Languages</h3>
+      <p>Python, C++, SQL</p>
+    </div>
+    <div class="skills-card">
+      <h3>AI & Machine Learning</h3>
+      <p>Scikit-learn, TensorFlow, Keras, NLTK, SpaCy</p>
+    </div>
+    <div class="skills-card">
+      <h3>Web Technologies</h3>
+      <p>HTML5, CSS, JavaScript, React JS, Django</p>
+    </div>
+  </div>
+    </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My</p>
+      <h1 class="title">Projects</h1>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <h3>Dictionary Project</h3>
+          <p>Interactive dictionary app in Python using API & JSON with bookmarking and error handling.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Plant Disease Detection</h3>
+          <p>Deep learning (CNN + Streamlit) system to classify plant leaf images for smart farming.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>YOLO Bicep Curl Detection</h3>
+          <p>YOLOv8 real-time object detection integrated into Streamlit for live monitoring & analysis.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>IPL Match Winner Prediction</h3>
+          <p>Machine Learning based predictive system for IPL outcomes with interactive Streamlit UI.</p>
+        </div>
+      </div>
+    </section>
+
+<!-- ===== Contact Section ===== -->
+<section id="contact">
+  <p class="section__text__p1">Get In Touch</p>
+  <h1 class="title">Contact Me</h1>
+
+  <div class="contact-container">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <p><strong>Email:</strong> <a href="mailto:kovvuriganeshreddy369@gmail.com">kovvuriganeshreddy369@gmail.com</a></p>
+      <p><strong>Phone:</strong> +91 8340034597</p>
+      <p><strong>Location:</strong> India</p>
+    </div>
+
+    <!-- Contact Form -->
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-color-1">Send Message</button>
+    </form>
+  </div>
+
+  <!-- Status Message -->
+  <p id="status-message" style="margin-top: 1rem; font-weight: 500;"></p>
+</section>
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
